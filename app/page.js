@@ -35,7 +35,7 @@ export default async function Home({ searchParams }) {
           <Link
             key={item.id}
             href={item.id === "all" ? "/" : `/?type=${item.id}`}
-            className={`border rounded-xl p-3 bg-white ${
+            className={`border rounded-xl p-3 ${
               (type || "all") === item.id
                 ? "bg-blue-500 text-white"
                 : "bg-white text-black"
